@@ -1,3 +1,3 @@
-# digitome
+# digiTome
 
 > The Digital Tome
